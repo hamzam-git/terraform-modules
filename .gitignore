@@ -1,0 +1,19 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets: never commit
+*.secret.tfvars
+.env
+
+# Modules don't pin exact provider builds; the projects that use them do
+.terraform.lock.hcl
